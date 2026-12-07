@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {fieldNotes} from './outside-content.mjs';
 import {outsideIndex,outsideArticle,outsideSitemapUrls} from './outside.mjs';
 
-test('nine unique, substantial, actionable, internally linked field notes',()=>{
- assert.equal(fieldNotes.length,9);
+test('ten unique, substantial, actionable, internally linked field notes',()=>{
+ assert.equal(fieldNotes.length,10);
  assert.equal(new Set(fieldNotes.map(x=>x.slug)).size,fieldNotes.length);
  for(const note of fieldNotes){
   assert.match(note.slug,/^[a-z0-9-]+$/);
@@ -37,7 +37,15 @@ test('nonexistent article does not manufacture content',()=>{
 });
 test('every new article and hub is discoverable in sitemap',()=>{
  const urls=outsideSitemapUrls();
- assert.equal(urls.length,10);
+ assert.equal(urls.length,11);
  assert.equal(urls[0],'/outside');
  for(const note of fieldNotes)assert.ok(urls.includes('/outside/'+note.slug));
+});
+
+test('new first-dinner guide answers first-time intent and preserves WTLST distinction',()=>{
+ const page=outsideArticle('dinner-with-strangers-first-time-what-to-expect');
+ assert.ok(page.includes('Five questions worth asking before you pay'));
+ assert.ok(page.includes('Turn a good night into a second meeting'));
+ assert.ok(page.includes('not a dinner reservation platform'));
+ assert.ok(page.includes('https://www.thewtlst.com/outside/dinner-with-strangers-first-time-what-to-expect'));
 });
