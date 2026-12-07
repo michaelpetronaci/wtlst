@@ -189,5 +189,94 @@ export const fieldNotes=[
       "https://www.axios.com/local/philadelphia/2024/08/30/timeleft-app-dinner-make-friends-philly"
     ]
   ]
+},
+{
+  "slug": "dinner-with-strangers-first-time-what-to-expect",
+  "title": "Dinner With Strangers for the First Time: What to Expect",
+  "description": "Considering your first dinner with strangers? Understand the format, safety checks, conversation starters, costs and how to turn one evening into a real connection.",
+  "intro": "The invitation sounds simple: sit down for dinner with people you have never met. Then the questions start. Will everyone arrive alone? Who pays? What if conversation stalls? You do not need to be an extrovert to enjoy the evening, but a little preparation can make the difference between curiosity and anxiety.",
+  "sections": [
+    {
+      "h": "Know which kind of dinner you are booking",
+      "p": [
+        "An organized dinner-with-strangers experience usually falls into one of three formats: a restaurant table assembled by an organizer, a hosted meal in a private home, or a recurring supper club where regulars return with occasional guests. These are different social experiences. Before committing, find out whether there is an identifiable organizer, how many people will attend, and whether the same people typically meet again.",
+        "Some platforms match people into new groups for each event, while others let a host review requests to join a meal. For example, Timeleft describes coordinated group outings, while The Dinner Club describes home-hosted dinners that guests can request to join. These are examples of formats, not WTLST services. Check the current details with the provider before booking."
+      ]
+    },
+    {
+      "h": "Five questions worth asking before you pay",
+      "p": [
+        "Ask: Where is the gathering? How many guests are expected? Is the meal included in the ticket price? What happens if you cancel? Can you attend alone? If it is a private-home event, ask how the host is identified, when the exact address is disclosed, and whether anyone will be available if something feels wrong. Avoid paying a stranger through an unusual link that you cannot verify.",
+        "Also confirm how food allergies, accessibility needs and photographs are handled. You do not owe anyone your address, relationship status or personal social-media profile to make dinner conversation. For your first experience, a public restaurant may feel more comfortable than a private home. Share your plans with someone you trust if that helps you feel secure."
+      ]
+    },
+    {
+      "h": "What the first ten minutes might feel like",
+      "p": [
+        "Arrive on time, locate the host or reservation, and say plainly: “Hi, I'm here for the group dinner. Is this the right table?” If you are early, that is an opportunity to meet one person before the whole group arrives. It is also perfectly normal to feel awkward while people look at menus, take off coats and work out where to sit.",
+        "Start with the immediate shared experience: “Is this your first one too?” “How did you hear about this?” or “Have you been to this restaurant before?” Those questions are easy to answer, unlike a demand for someone's full biography. If you have been matched into a group, avoid assuming that matching guarantees chemistry."
+      ]
+    },
+    {
+      "h": "Conversation starters that do not feel like an interview",
+      "p": [
+        "Ask for an opinion or a story: “What is a place in this city you wish more people knew about?” “What made you sign up tonight?” or “What is something you recently tried for the first time?” One good follow-up—“What happened next?”—does more than racing through a list of icebreakers.",
+        "Pay attention to the whole table. If two people dominate, invite someone else in without putting them on the spot: “We haven't heard your take yet, if you'd like to share.” It is fine to pass on personal questions. A good dinner makes room for different levels of openness, not mandatory confessions."
+      ]
+    },
+    {
+      "h": "Handle the bill, alcohol and an early exit clearly",
+      "p": [
+        "If the fee covers only organizing the group, you may still need to pay for your food and drinks. Confirm before ordering whether the restaurant splits bills individually or evenly. Mention significant dietary requirements privately to the host before arriving rather than discovering a problem at the table.",
+        "You are never obligated to drink alcohol, stay for another venue, or share contact details. If the evening is not for you, a simple “Thank you for having me; I'm heading out” is enough. An uncomfortable conversation is not a reason to ignore your safety instincts. Leave if you feel unsafe."
+      ]
+    },
+    {
+      "h": "Turn a good night into a second meeting",
+      "p": [
+        "Friendship rarely happens just because one dinner went well. When you enjoy talking with someone, make a low-pressure, specific suggestion: “I liked your recommendation about the market. Would you want to check it out next Saturday?” Let the other person decline without making it awkward.",
+        "If the organizer runs recurring events, ask whether returning guests can meet again or choose a regular circle. Follow up once, not repeatedly. A useful outcome from the evening might be one new person you want to see again, a better understanding of what kind of group you like, or simply a pleasant meal."
+      ]
+    },
+    {
+      "h": "Where WTLST fits",
+      "p": [
+        "WTLST is a free-to-apply selective-membership experiment, not a dinner reservation platform, matching service or promise of an invitation to a gathering. Our three-question Door Test explores a related idea: when only one seat remains, whom would you choose to invite? Your quiz answers are not used in admissions.",
+        "If you came here because you want stronger social connections, start with a real recurring activity or gathering in your own city. You can try the Door Test as a separate, playful question about what you value in other people."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is it weird to go to a dinner with strangers alone?",
+      "No. Many organized group-dinner formats are designed for solo attendees. Check the specific organizer's policy, and remember that arriving alone is not the same as being the only newcomer."
+    ],
+    [
+      "Are dinners with strangers safe?",
+      "Safety depends on the organizer, venue, checks and people involved. Verify the event independently, review cancellation and payment policies, consider a public venue for a first visit, and leave if something feels wrong."
+    ],
+    [
+      "Do I need to be outgoing to enjoy a stranger dinner?",
+      "No. You can ask a few genuine questions, listen well, and join in at your own pace. It is reasonable to choose a smaller table or structured event if large groups feel overwhelming."
+    ],
+    [
+      "Will I make friends at my first dinner?",
+      "Possibly, but there is no guarantee. The best predictor of an ongoing connection is whether both people want to meet again, not simply how lively the first meal felt."
+    ]
+  ],
+  "sources": [
+    [
+      "Timeleft: How it works",
+      "https://timeleft.com/how-it-works/"
+    ],
+    [
+      "The Dinner Club: Home-hosted dinners",
+      "https://thedinnerclub.eu/"
+    ],
+    [
+      "CDC: Improving social connectedness",
+      "https://www.cdc.gov/social-connectedness/improving/index.html"
+    ]
+  ]
 }
 ];
