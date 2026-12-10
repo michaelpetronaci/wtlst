@@ -278,5 +278,83 @@ export const fieldNotes=[
       "https://www.cdc.gov/social-connectedness/improving/index.html"
     ]
   ]
+},
+{
+  "slug": "what-to-write-in-a-private-members-club-application",
+  "title": "What to Write in a Private Members’ Club Application",
+  "description": "Write an honest membership personal statement with a three-part framework, annotated examples, and checks for references, fees and privacy before applying.",
+  "intro": "A private club application is not a competition to sound important. When a form asks why you want to join, explain why this particular community matters to you, what you would actually do there, and how you would participate. There is no universal answer or guaranteed route to acceptance.",
+  "sections": [
+    {
+      "h": "Read the actual question before writing",
+      "p": [
+        "Different clubs ask for different things. Tokyo American Club publishes an application that asks about motivation and contribution, while the Vintry and Dowgate Wards Club asks for a brief reason and has separate proposer and seconder sections. Read the current form rather than assuming a template fits every institution.",
+        "Separate required eligibility information from your personal statement. If the club asks for a professional biography, provide one accurately. If it asks why you want to join, do not spend the entire answer repeating your job history."
+      ]
+    },
+    {
+      "h": "Use three parts: interest, participation, contribution",
+      "p": [
+        "First identify a specific aspect of the club that genuinely interests you, such as a published discussion programme or a shared artistic interest. Second, describe a realistic way you would participate. Third, explain a modest contribution you could make, even if it is simply being a reliable and considerate participant.",
+        "Write one sentence for each part before expanding. Replace vague claims about exceptional people or exclusive access with details you could comfortably explain in conversation. If the form has a word limit, respect it; otherwise a short paragraph is a reasonable starting point, not a universal rule."
+      ]
+    },
+    {
+      "h": "Two fictional examples, and why they work",
+      "p": [
+        "For an arts-focused club: ‘I have been taking evening printmaking classes for two years and would like to meet people working in other creative disciplines. Your public programme of artist talks is particularly interesting to me. I would enjoy attending regularly and sharing recommendations from the exhibitions I visit.’ The answer names a real interest, a specific reason and a plausible contribution. Only use details that are true for you.",
+        "For a neighborhood-oriented club: ‘I recently moved to the area and want to build connections beyond work. I am interested in the club’s published local history programme and would like to attend its discussions. I have helped organize small volunteer gatherings before and would be happy to help where appropriate.’ This does not pretend the applicant has an established local network or promise unlimited time."
+      ]
+    },
+    {
+      "h": "Avoid the prestige paragraph",
+      "p": [
+        "An answer such as ‘I want to surround myself with influential people and expand my network’ tells the reader little about your interest in the particular group. Ask yourself whether the same statement could be pasted into twenty other applications. If so, revise it.",
+        "Do not invent accomplishments, exaggerate friendships with members or promise introductions you cannot make. A club may have criteria you do not meet; honest writing cannot remove those requirements. You are also deciding whether the club suits you, not merely seeking approval."
+      ]
+    },
+    {
+      "h": "Handle references and private information separately",
+      "p": [
+        "If a proposer is required, ask someone who actually knows you and confirm that they meet the club’s rules. The Arts Club of Chicago, for example, publishes separate instructions for members proposing applicants. Do not list someone without their permission or pay a stranger who claims to guarantee admission.",
+        "Before submitting, check the official application channel, privacy notice, joining fee, recurring dues, refund rules and whether payment is due before a decision. Provide required information through the verified channel; avoid volunteering sensitive personal details in a free-text statement when they are not needed."
+      ]
+    },
+    {
+      "h": "A final five-minute edit",
+      "p": [
+        "Read the answer aloud. Check that the club name is correct, the activities you mention are actually offered, and your availability is realistic. Remove empty adjectives and any sentence that sounds like a sales pitch. Keep a copy of what you submit and follow the club’s stated timeline for inquiries.",
+        "WTLST is a separate free-to-apply selective-membership experiment. This guide is general editorial advice, not a description of WTLST admissions criteria or a promise of membership benefits. The Door Test is a playful question about whom you would invite, not an admissions assessment."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "How long should a club membership personal statement be?",
+      "Follow the form’s limit. If none is specified, start with a concise paragraph covering your motivation, participation and contribution."
+    ],
+    [
+      "What if I do not know any current members?",
+      "Check whether the specific club requires a proposer or offers an alternative application route. Never invent a reference."
+    ],
+    [
+      "Can a good statement guarantee acceptance?",
+      "No. Eligibility, capacity and the club’s own decision process may matter, and no wording guarantees admission."
+    ]
+  ],
+  "sources": [
+    [
+      "Tokyo American Club: membership application",
+      "https://explore.tokyoamericanclub.org/wp-content/uploads/2023/10/2023-09-MSO-Application-Form-FINAL-V3.pdf#page=11"
+    ],
+    [
+      "Vintry and Dowgate Wards Club: application guidance",
+      "https://vintryanddowgate.org.uk/wp-content/uploads/2025/04/VDWC-Membership-Application-Form-Notes-for-Completion-March-2024.pdf#page=2"
+    ],
+    [
+      "Arts Club of Chicago: proposing a member",
+      "https://artsclubofchicago.clubhouseonline-e3.com/How_to_Propose_a_New_Member"
+    ]
+  ]
 }
 ];
