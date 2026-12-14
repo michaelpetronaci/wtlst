@@ -127,7 +127,7 @@ function inbound(){
   const value=JSON.parse(decodeURIComponent(hash.slice(6)));
   if(!apply(value))return;
   const u=new URLSearchParams(location.search);
-  if(u.get('utm_source')==='guest_list_share'&&u.get('utm_campaign')==='guest_list')tr('guest_list_referral_visit');
+  if(u.get('utm_source')==='guest_list_share'&&u.get('utm_campaign')==='guest_list')window.wtlstAnalytics?.onReady?.(()=>tr('guest_list_referral_visit'));
   feedback.textContent='A shared table is on the page. You can edit it and make your own.';
  }catch{feedback.textContent='That guest-list link could not be opened. You can still build a new one.';}
 }
