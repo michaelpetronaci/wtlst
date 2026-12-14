@@ -9,7 +9,9 @@
         "includeFiles": [
           "assets.json",
           "the-test.html",
-          "analytics-client.js"
+          "analytics-client.js",
+          "guest-list.js",
+          "guest-list.css"
         ],
         "maxDuration": 120
       }
