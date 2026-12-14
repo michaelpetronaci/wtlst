@@ -7,7 +7,7 @@ import {renderDoorTest} from './door-test-meta.mjs';
 import {outsideIndex,outsideArticle,outsideSitemapUrls} from './outside.mjs';
 import {deliver,sameSecret} from './email.mjs';
 import {withAnalytics} from './analytics.mjs';
-import {guestListExperience,guestListEssay,GUEST_PATH,GUEST_ESSAY} from './guest-list.mjs';
+import {guestListExperience,guestListEssay,guestListEdition,GUEST_PATH,GUEST_ESSAY} from './guest-list.mjs';
 const assets=JSON.parse(await readFile(new URL('./assets.json',import.meta.url),'utf8'));
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml'};
 export async function handler(req,res){
@@ -43,6 +43,10 @@ export async function handler(req,res){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=0, must-revalidate'});
    return res.end(req.method==='HEAD'?undefined:withAnalytics(guestListEssay()));
   }
+  if(path===GUEST_PATH+'/the-artists-table'||path===GUEST_PATH+'/the-artists-table/'){
+   res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=0, must-revalidate'});
+   return res.end(req.method==='HEAD'?undefined:withAnalytics(guestListEdition()));
+  }
   if(path==='/the-test'||path==='/the-test/'){
    res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=0, must-revalidate'});
    return res.end(req.method==='HEAD'?undefined:withAnalytics(renderDoorTest(await readFile(new URL('./the-test.html',import.meta.url),'utf8'),requestUrl.searchParams.get('result'))));
@@ -60,7 +64,7 @@ export async function handler(req,res){
   }
   if(path==='/sitemap.xml'){
    res.writeHead(200,{'Content-Type':'application/xml; charset=utf-8','Cache-Control':'public, max-age=3600'});
-   const paths=['/','/the-test',GUEST_PATH,GUEST_ESSAY,...outsideSitemapUrls()];
+   const paths=['/','/the-test',GUEST_PATH,GUEST_ESSAY,GUEST_PATH+'/the-artists-table',...outsideSitemapUrls()];
    const urls=paths.map(p=>'<url><loc>https://www.thewtlst.com'+p+'</loc></url>').join('');
    return res.end(req.method==='HEAD'?undefined:'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls+'</urlset>');
   }
