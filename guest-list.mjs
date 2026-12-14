@@ -1,4 +1,5 @@
 import {essay} from './guest-list-editorial.mjs';
+import {edition} from './guest-list-edition.mjs';
 export const GUEST_PATH='/the-guest-list';
 export const GUEST_ESSAY='/the-guest-list/essay';
 const HOME='https://www.thewtlst.com';
@@ -48,6 +49,7 @@ export function guestListExperience(){
  +fields+'<p class="gl-hint">Five guests, at least three different worlds. Different eras are welcome; living and historical figures are equally valid.</p>'
  +'<div id="guest-list-error" class="gl-error" role="alert"></div><div class="gl-form-action"><button type="button" class="gl-btn" id="guest-list-save">SAVE VISUAL · PNG</button><button type="button" class="gl-btn secondary" id="guest-list-share">SHARE TABLE</button><button type="button" class="gl-btn secondary" id="guest-list-copy">COPY LINK</button></div><p id="guest-list-feedback" class="gl-feedback" role="status" aria-live="polite"></p></form>'
  +'<p class="gl-privacy">No account or email is needed. Your selections stay in this browser unless you choose to share a link. Shared links include the names and optional notes you entered; anyone with the link can see them. Downloaded images likewise display your selections. Optional Google Analytics is subject to your separate consent.</p>'
+ +'<div class="gl-essay-cta"><p class="gl-kicker">THE GUEST LIST / EDITION 002</p><h2>The Artists’ Table</h2><p>What if five makers from different worlds were asked whether art could change how we live?</p><a class="gl-btn secondary" href="/the-guest-list/the-artists-table">READ THE ARTISTS’ TABLE</a></div>'
  +'<div class="gl-essay-cta"><p class="gl-kicker">BEHIND THE IDEA</p><h2>Who belongs in an interesting room?</h2><p>Why bringing impressive people together is not always the same thing as bringing interesting people together.</p><a class="gl-btn secondary" href="'+GUEST_ESSAY+'">READ THE EDITORIAL</a></div>'
  +'<p class="gl-privacy">Curious who you would invite when there is only one seat? <a href="/the-test">Take the three-question Door Test</a>. It is a separate, playful experience, not a membership assessment. <a href="/">Discover WTLST</a> — free to apply, admission not guaranteed.</p></div></section></main>';
  return layout({title:'The Guest List — Six Seats. One Table. | WTLST',description:'Build your dream dinner table with five guests from different worlds. Give the evening a name, create an editorial graphic and share your guest list. No account needed.',path:GUEST_PATH,body,script:true,jsonLd:{'@context':'https://schema.org','@type':'WebApplication',name:'The Guest List',description:'An editorial six-seat imaginary dinner-table creator',url:HOME+GUEST_PATH,applicationCategory:'EntertainmentApplication',operatingSystem:'Web',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'},isAccessibleForFree:true,creator:{'@type':'Organization',name:'WTLST'}}});
@@ -59,6 +61,18 @@ export function guestListEssay(){
  +'<div class="gl-actions" style="justify-content:start;margin-bottom:60px"><a class="gl-btn" href="'+GUEST_PATH+'">BUILD YOUR TABLE</a></div>'
  +sections+'<aside class="gl-pull" aria-label="Editorial reflection">“An impressive table is not necessarily an interesting table.”</aside>'
  +sources+'<div class="gl-essay-cta"><p class="gl-kicker">YOUR TURN / THE GUEST LIST</p><h2>Who is coming to your table?</h2><p>Six seats. One is yours. Make a list that could become a conversation.</p><a class="gl-btn" href="'+GUEST_PATH+'">SET THE TABLE</a></div>'
+ +'<div class="gl-essay-cta"><p class="gl-kicker">NEXT IN THE SERIES</p><h2>The Artists’ Table</h2><p>Hilma af Klint, Gordon Parks, Issey Miyake, Ousmane Sembène and Alice Waters. One conversation about art and ordinary life.</p><a class="gl-btn secondary" href="/the-guest-list/the-artists-table">READ EDITION 002</a></div>'
  +'<p class="gl-privacy">WTLST is a separate free-to-apply selective membership experiment. Neither the essay nor the table-builder influences admissions. <a href="/the-test">Discover the Door Test</a>.</p></main>';
  return layout({title:essay.title+' | WTLST',description:essay.description,path:GUEST_ESSAY,body,article:true,jsonLd:{'@context':'https://schema.org','@type':'Article',headline:essay.title,description:essay.description,inLanguage:'en',mainEntityOfPage:HOME+GUEST_ESSAY,isAccessibleForFree:true,author:{'@type':'Organization',name:'WTLST'},publisher:{'@type':'Organization',name:'WTLST',url:HOME},citation:essay.sources.map(x=>x[1])}});
+}
+
+export function guestListEdition(){
+ const path=GUEST_PATH+'/'+edition.slug;
+ const sections=edition.sections.map(s=>'<section class="gl-article-section"><h2>'+esc(s.h)+'</h2>'+s.p.map(p=>'<p>'+esc(p)+'</p>').join('')+'</section>').join('');
+ const citations='<section class="gl-endnotes"><h2>Documentation</h2><p>This is a speculative arrangement of documented people, not an interview, encounter, endorsement or imagined transcript. Historical and biographical claims are attributed below.</p><ol>'
+ +edition.sources.map(([name,url])=>'<li><a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(name)+'</a></li>').join('')+'</ol></section>';
+ const body='<main class="gl-editorial"><p class="gl-kicker">'+esc(edition.byline)+'</p><h1>'+esc(edition.title)+'</h1><p class="gl-standfirst">'+esc(edition.dek)+'</p>'
+ +sections+citations+'<div class="gl-essay-cta"><p class="gl-kicker">YOUR TURN / THE GUEST LIST</p><h2>Five guests. Different worlds.</h2><p>Build a dinner table that is more than a roster of famous names. Save it as a graphic or share your invitation with someone curious.</p><a class="gl-btn" href="'+GUEST_PATH+'">SET YOUR TABLE</a> <a class="gl-btn secondary" href="'+GUEST_ESSAY+'">READ THE ORIGINAL ESSAY</a></div>'
+ +'<p class="gl-privacy">WTLST is free to apply to, admission is not guaranteed, and The Guest List has no influence on membership. <a href="/the-test">Explore the Door Test</a>.</p></main>';
+ return layout({title:edition.title+' | The Guest List | WTLST',description:edition.description,path,body,article:true,jsonLd:{'@context':'https://schema.org','@type':'Article',headline:edition.title,description:edition.description,inLanguage:'en',mainEntityOfPage:HOME+path,isAccessibleForFree:true,author:{'@type':'Organization',name:'WTLST'},publisher:{'@type':'Organization',name:'WTLST',url:HOME},citation:edition.sources.map(x=>x[1])}});
 }
