@@ -4,6 +4,9 @@ on:
     paths:
       - 'guest-list.mjs'
       - 'guest-list-editorial.mjs'
+      - 'guest-list-edition.mjs'
+      - 'guest-list-edition.test.mjs'
+      - 'GUEST_LIST_PLAYBOOK.md'
       - 'guest-list.js'
       - 'guest-list.css'
       - 'guest-list.test.mjs'
@@ -29,8 +32,9 @@ jobs:
           node --check guest-list.js
           node --check guest-list.mjs
           node --check guest-list-editorial.mjs
+          node --check guest-list-edition.mjs
           node --check analytics-client.js
           node --check server.mjs
           node --check outside.mjs
       - name: Guest List, analytics and existing funnel regression tests
-        run: node --test guest-list.test.mjs analytics.test.mjs outside.test.mjs door-test-meta.test.mjs operator/door-flow-patch.test.mjs
+        run: node --test guest-list.test.mjs guest-list-edition.test.mjs analytics.test.mjs outside.test.mjs door-test-meta.test.mjs operator/door-flow-patch.test.mjs
