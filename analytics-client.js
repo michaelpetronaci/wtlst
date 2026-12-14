@@ -3,11 +3,22 @@
 (function(){
 'use strict';
 const ID='G-JLQFSB8XW6',KEY='wtlst-analytics-consent-v1';
-const allowed=new Set(['page_view','door_test_started','door_test_completed','application_started','application_verified','editorial_cta']);
-let choice='unset',started=false,applicationTouched=false,previousPage='';
+const allowed=new Set(['page_view','door_test_started','door_test_completed','application_started','application_verified','editorial_cta','guest_list_started','guest_list_completed','guest_list_shared','guest_list_saved','guest_list_referral_visit']);
+let choice='unset',started=false,applicationTouched=false,previousPage='',readyCallbacks=[];
 function readChoice(){try{const v=localStorage.getItem(KEY);return v==='allow'||v==='deny'?v:'unset';}catch{return 'unset';}}
 function saveChoice(v){try{localStorage.setItem(KEY,v);}catch{}}
-function path(){return window.location.origin+window.location.pathname;}
+function path(){
+ const url=new URL(window.location.origin+window.location.pathname);
+ // Allow only safe campaign parameters. Never send names, application data or guest-list hash to GA4.
+ if(url.pathname==='/the-guest-list'){
+  const params=new URLSearchParams(location.search);
+  for(const key of ['utm_source','utm_medium','utm_campaign']){
+   const value=params.get(key);
+   if(value&&/^[a-z0-9_-]{1,40}$/.test(value))url.searchParams.set(key,value);
+  }
+ }
+ return url.toString();
+}
 function pageName(){const view=new URLSearchParams(location.search).get('view');return document.title+(view==='apply'?' / application':view==='status'?' / status':'');}
 function gtag(){window.dataLayer.push(arguments);}
 function send(name){
@@ -38,6 +49,7 @@ function initAnalytics(){
  script.referrerPolicy='no-referrer';
  document.head.appendChild(script);
  pageView();
+ readyCallbacks.splice(0).forEach(fn=>{try{fn()}catch{}});
 }
 const css=[
 '#wtlst-consent{position:fixed;z-index:2147483500;bottom:18px;left:18px;right:18px;max-width:600px;background:#191c17;border:1px solid #8b9980;box-shadow:0 7px 30px #0009;padding:22px;color:#f6f6ef;font:14px/1.5 Arial,Helvetica,sans-serif}',
@@ -73,7 +85,7 @@ panel.addEventListener('click',function(e){const btn=e.target.closest('button[da
 preferences.addEventListener('click',function(){panel.hidden=false;preferences.hidden=true;panel.querySelector('button.wtlst-allow').focus();});
 document.body.append(panel,preferences);
 choice=readChoice();render();if(choice==='allow')initAnalytics();
-window.wtlstAnalytics=Object.freeze({track:send});
+window.wtlstAnalytics=Object.freeze({track:send,onReady(fn){if(typeof fn!=='function')return;if(choice==='allow'&&started)fn();else readyCallbacks.push(fn);}});
 const oldPush=history.pushState;
 history.pushState=function(){const r=oldPush.apply(this,arguments);queueMicrotask(pageView);return r;};
 window.addEventListener('popstate',()=>queueMicrotask(pageView));
