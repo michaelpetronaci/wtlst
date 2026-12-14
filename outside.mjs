@@ -25,6 +25,7 @@ const baseCss=[
 '.button:hover{background:#eaffab}.button.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}.button.secondary:hover{border-color:var(--acid)}',
 '.related{padding:35px 0}.related a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}.related a:hover{color:var(--acid)}',
 'footer{border-top:1px solid var(--line);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:32px 0 45px;display:flex;justify-content:space-between;gap:20px}footer a{text-decoration:none}',
+'.guest-feature{padding:34px;margin:42px 0 0;border:1px solid #6f6b62;background:#181b18}.guest-feature h2{font:normal clamp(31px,5vw,51px)/1.07 Georgia,serif;letter-spacing:-.04em}.guest-feature p{color:#c8c2b5;max-width:680px}.guest-feature a{display:inline-block;margin:13px 15px 0 0;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}',
 '@media(max-width:700px){main{padding-top:45px}.cards{grid-template-columns:1fr}.nav{gap:11px}.card{min-height:auto}footer{flex-direction:column}}'
 ].join('\n');
 const esc=(s)=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
@@ -56,6 +57,7 @@ export function outsideIndex(){
  const body='<p class="eyebrow">WTLST / OUTSIDE / FIELD NOTES</p><h1>Better rooms.<br>Better people.<br>Better questions.</h1>'
  +'<p class="lead">Practical field notes for getting invited, making the first move, hosting strangers, and finding your people. No manufactured mystique. No magic formula.</p>'
  +'<p class="muted">WTLST OUTSIDE is a public reading room. You don\'t have to apply to read any of it.</p>'
+ +'<aside class="guest-feature" aria-label="WTLST Guest List editorial"><p class="eyebrow">A WTLST EDITORIAL SERIES / Nº 001</p><h2>The Guest List.</h2><p>Six seats. One table. Five people from different worlds. Explore why the best imaginary dinner parties ask more interesting questions than a list of famous names.</p><a href="/the-guest-list/essay">Read the essay ↗</a><a href="/the-guest-list">Build your table ↗</a></aside>'
  +'<div class="cards">'+cards+'</div>'+promo();
  return layout({title:'Outside: field notes on finding your people',
  description:'Practical guides to meeting people in a new city, hosting strangers, starting a club, and belonging. Free original field notes from WTLST.',
