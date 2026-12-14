@@ -1,0 +1,36 @@
+name: Guest List Editorial, UX & Privacy
+on:
+  pull_request:
+    paths:
+      - 'guest-list.mjs'
+      - 'guest-list-editorial.mjs'
+      - 'guest-list.js'
+      - 'guest-list.css'
+      - 'guest-list.test.mjs'
+      - 'server.mjs'
+      - 'outside.mjs'
+      - 'analytics-client.js'
+      - 'vercel.json'
+      - '.github/workflows/guest-list-ci.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Syntax checks
+        run: |
+          node --check guest-list.js
+          node --check guest-list.mjs
+          node --check guest-list-editorial.mjs
+          node --check analytics-client.js
+          node --check server.mjs
+          node --check outside.mjs
+      - name: Guest List, analytics and existing funnel regression tests
+        run: node --test guest-list.test.mjs analytics.test.mjs outside.test.mjs door-test-meta.test.mjs operator/door-flow-patch.test.mjs
