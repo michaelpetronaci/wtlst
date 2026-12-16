@@ -49,18 +49,19 @@ function simulate(stored){
  const events={},head=[],body=[],local={value:stored};
  function element(name){
   return {name,hidden:false,attrs:{},listeners:{},setAttribute(k,v){this.attrs[k]=v;},
-    addEventListener(n,cb){this.listeners[n]=cb;},querySelector(){return{focus(){}};},focus(){}};
+    addEventListener(n,cb){this.listeners[n]=cb;},querySelector(selector){if(selector==='#wtlst-analytics-option')return this.analyticsOption??={checked:false,focus(){}};return{focus(){}};},focus(){}};
  }
  const doc={head:{appendChild(e){head.push(e);}},body:{append(...nodes){body.push(...nodes);}},
  createElement:element,addEventListener(n,cb){events[n]=cb;},title:'WTLST'};
  const url='https://www.thewtlst.com/?view=apply&ref=private-ref&invite=private-invite';
  const window={location:new URL(url),addEventListener(){},dataLayer:undefined};
+ let reloads=0;window.location.reload=()=>{reloads++;};
  const history={pushState(){}};
  const context={window,document:doc,location:window.location,history,URL,URLSearchParams,Date,
  localStorage:{getItem(){return local.value;},setItem(k,v){local.value=v;}},
  queueMicrotask(cb){cb();},console};
  vm.runInNewContext(client,context,{filename:'analytics-client.js'});
- return {head,body,window,local};
+ return {head,body,window,local,history,get reloads(){return reloads;}};
 }
 test('GA4 remains unloaded and silent without optional consent',()=>{
  const page=simulate(null);
@@ -79,4 +80,60 @@ test('after opt-in GA4 events exclude URL query strings and personal form values
  assert.match(raw,/application_verified/);
  assert.doesNotMatch(raw,/private-ref|private-invite|private@example.com|personal text/);
  assert.match(raw,/https:\/\/www.thewtlst.com\//);
+});
+
+function click(panel,dataset){
+ panel.listeners.click({target:{closest(){return {dataset};}}});
+}
+test('consumer notice gives equal accept and reject choices and manages optional cookies',()=>{
+ const page=simulate(null),[panel,preferences]=page.body;
+ assert.match(panel.innerHTML,/We value your privacy/);
+ assert.match(panel.innerHTML,/Accept all/);
+ assert.match(panel.innerHTML,/Reject all/);
+ assert.match(panel.innerHTML,/Manage preferences/);
+ assert.equal(preferences.textContent,'Cookie preferences');
+ click(panel,{action:'manage'});
+ assert.match(panel.innerHTML,/Always active/);
+ assert.match(panel.innerHTML,/id="wtlst-analytics-option" type="checkbox">/);
+ assert.equal(page.window.dataLayer,undefined);
+ click(panel,{action:'save'});
+ assert.equal(page.local.value,'deny');
+ assert.equal(page.window.dataLayer,undefined);
+ assert.ok(panel.hidden);
+ preferences.listeners.click();
+ panel.querySelector('#wtlst-analytics-option').checked=true;
+ click(panel,{action:'save'});
+ assert.equal(page.local.value,'allow');
+ assert.equal(page.head.filter(x=>x.src?.includes('googletagmanager.com')).length,1);
+ assert.match(JSON.stringify(page.window.dataLayer.map(x=>Array.from(x))),/page_view/);
+});
+test('accept all after pre-consent navigation records first page and maintains advertising denial',()=>{
+ const page=simulate(null);
+ page.history.pushState();
+ click(page.body[0],{choice:'allow'});
+ const calls=page.window.dataLayer.map(x=>Array.from(x));
+ assert.equal(calls.filter(x=>x[0]==='event'&&x[1]==='page_view').length,1);
+ const defaultConsent=calls.find(x=>x[0]==='consent'&&x[1]==='default')[2];
+ assert.equal(defaultConsent.ad_storage,'denied');
+ assert.equal(defaultConsent.ad_user_data,'denied');
+ assert.equal(defaultConsent.ad_personalization,'denied');
+ click(page.body[0],{choice:'deny'});
+ assert.equal(page.local.value,'deny');
+ assert.equal(page.reloads,1);
+ const count=page.window.dataLayer.length;
+ page.window.wtlstAnalytics.track('guest_list_completed');
+ assert.equal(page.window.dataLayer.length,count);
+});
+test('saved consent survives the UI refresh and can be reopened',()=>{
+ for(const choice of ['allow','deny']){
+  const page=simulate(choice),[panel,preferences]=page.body;
+  assert.ok(panel.hidden);
+  assert.equal(preferences.hidden,false);
+  preferences.listeners.click();
+  const checked=choice==='allow'?' checked':'';
+  assert.ok(panel.innerHTML.includes('id="wtlst-analytics-option" type="checkbox"'+checked+'>'));
+  click(panel,{action:'back'});
+  assert.equal(page.local.value,choice);
+  assert.ok(panel.hidden);
+ }
 });
