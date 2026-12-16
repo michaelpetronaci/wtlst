@@ -356,5 +356,344 @@ export const fieldNotes=[
       "https://artsclubofchicago.clubhouseonline-e3.com/How_to_Propose_a_New_Member"
     ]
   ]
+},
+{
+  "slug": "how-to-ask-friends-to-include-you-in-plans",
+  "title": "How to Ask Friends to Include You in Plans Without Inviting Yourself",
+  "description": "Want to join friends' plans without putting anyone on the spot? Use these low-pressure scripts for casual outings, future invitations and awkward refusals.",
+  "intro": "You hear two friends discussing a Saturday outing. You would like to go, but nobody has invited you. Instead of guessing whether the omission was deliberate, separate a request for permission from a demand for a place. A good request leaves the organiser with a genuine choice.",
+  "sections": [
+    {
+      "h": "Work out what kind of plan it is",
+      "p": [
+        "A walk, open café meetup or public exhibition is usually easier to expand than a birthday dinner with a reserved table, a private visit or a ticketed outing. The important distinction is not how much you want to go, but whether adding someone changes the plan for the people who made it.",
+        "Research by Givi and colleagues on everyday social invitations suggests people can be overly pessimistic about how others will receive a request to join. That does not make every invitation negotiable. Treat the research as a reason to ask thoughtfully, not as permission to ignore a boundary."
+      ]
+    },
+    {
+      "h": "Ask the person who can actually decide",
+      "p": [
+        "For a flexible outing, try: ‘That sounds like my kind of Saturday. Would it work if I joined, or is it already a set plan?’ If your friend is a guest rather than the organiser, say: ‘If the host is open to it, I’d love to come along sometime.’ Do not ask a guest to secure an invitation on your behalf in front of everyone.",
+        "A private message can be kinder than a question asked at a table where an immediate refusal would feel embarrassing. Do not book a ticket, send money or arrive before you have a clear yes."
+      ]
+    },
+    {
+      "h": "Make the next invitation easier",
+      "p": [
+        "If the plan is fixed, signal an interest in future versions instead: ‘No worries about this one. If you do another gallery afternoon, I’d love to hear about it.’ Mention the activity rather than asking to be included in everything. This gives a friend useful information without making them responsible for your entire social calendar.",
+        "Offer a small alternative you can organise yourself: ‘I’m thinking of going to the Saturday market next week. Fancy joining?’ A specific suggestion turns a vague wish to belong into a possible shared experience."
+      ]
+    },
+    {
+      "h": "Respond to the answer without bargaining",
+      "p": [
+        "A straightforward yes means you can clarify the time, cost and meeting point. A maybe means wait for confirmation. A no deserves a simple response: ‘Understood — enjoy it.’ Do not ask several people separately after the organiser declines or demand an explanation.",
+        "If a close friend repeatedly talks about plans you are never included in, discuss the pattern privately at a separate time. Describe what you have noticed and ask whether there is something you are missing. A friendship conversation is different from negotiating a single invitation."
+      ]
+    },
+    {
+      "h": "Know when to invest somewhere else",
+      "p": [
+        "Try an appropriate invitation once and make one of your own. If interest is consistently one-sided, give yourself permission to explore other recurring groups. A refusal is information about this plan; a repeated pattern is information about where to invest your time. Neither is a verdict on your value.",
+        "For more ways to think about the company you choose, explore WTLST's Door Test. It is an editorial exercise, not an offer of access to a gathering."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is it rude to ask if I can join friends' plans?",
+      "Not necessarily. Ask the organiser about a flexible plan, make refusal easy and wait for an explicit invitation. Avoid asking to join intimate or capacity-limited occasions."
+    ],
+    [
+      "What should I say if friends make plans without me?",
+      "For a future outing, say you would enjoy that particular activity and would like to hear about the next one. Talk privately if exclusion feels like a recurring pattern."
+    ],
+    [
+      "Should I ask again if nobody answers?",
+      "Treat silence as no confirmed invitation. Arrange something else rather than showing up or pressing multiple people."
+    ]
+  ],
+  "sources": [
+    [
+      "Givi et al.: Self-Invitation Hesitation",
+      "https://pubmed.ncbi.nlm.nih.gov/40103185/"
+    ],
+    [
+      "The Guardian: everyday self-invitation research and etiquette",
+      "https://www.theguardian.com/wellness/2025/jul/16/friends-making-plans-without-you-self-invite"
+    ]
+  ]
+},
+{
+  "slug": "how-to-handle-inside-jokes-in-a-new-friend-group",
+  "title": "How to Handle Inside Jokes When You're New to a Friend Group",
+  "description": "When a new group keeps laughing about things you don't know, learn how to ask for context, join the conversation and recognise persistent exclusion.",
+  "intro": "The group erupts into laughter at a name you have never heard. You are sitting beside everyone but have no idea what happened. An inside joke is evidence of shared history, not automatically a sign that newcomers are unwelcome. What matters is what the group does when you offer it a chance to include you.",
+  "sections": [
+    {
+      "h": "Ask for the smallest piece of missing context",
+      "p": [
+        "You do not need the complete history of a friendship to understand a moment. At a natural pause, try: ‘Wait, who’s Martin in this story?’ or ‘I feel like I’ve missed one excellent chapter — what happened?’ A specific question is easier to answer than ‘What are you all laughing about?’",
+        "If it turns out to be a private or sensitive story, accept a short answer and change direction. The goal is participation, not access to every detail of other people's lives. You can smile at the group's enjoyment without pretending that you understood the joke."
+      ]
+    },
+    {
+      "h": "Move from the old story to a shared subject",
+      "p": [
+        "Once someone supplies the background, use an element of the story that is relevant to everyone present. If the joke concerns a disastrous camping trip, ask which trip they would actually repeat. You have moved from shared history to a question you can answer as well.",
+        "Avoid immediately competing with a longer, funnier story of your own. A brief personal example followed by a question is often enough. If the group has been trading references for a while, introduce a fresh subject linked to the present: the food, a film someone mentioned or an upcoming activity."
+      ]
+    },
+    {
+      "h": "Look at how people respond, not just how much they laugh",
+      "p": [
+        "Research on group humour has described how shared joking can strengthen a group's identity while making implicit norms important. In ordinary social life, the useful observation is whether someone pauses, explains or invites your contribution when you ask.",
+        "One unexplained joke could be a missed conversational cue. Repeated dismissal, jokes at your expense, or a pattern of ignoring your contributions are different. If you feel uncomfortable, you can say: ‘I’m happy to laugh with everyone, but that one felt a bit personal.’ You do not need to perform amusement to earn a seat."
+      ]
+    },
+    {
+      "h": "Build one connection rather than trying to win the whole table",
+      "p": [
+        "Find a conversational opening with one person during a quieter moment. ‘How did you get into this group?’ is a useful question if you have not already covered it. Ask about something they mentioned and share a little about yourself. This can create a new thread that is not dependent on the group's history.",
+        "At the next gathering, recall a detail that person voluntarily shared or suggest something small to do together. Familiarity develops through new experiences, not through collecting everyone's old stories."
+      ]
+    },
+    {
+      "h": "If you are the person with the shared history",
+      "p": [
+        "A ten-second introduction can change the conversation: ‘This is about the time our train stopped in the middle of nowhere.’ Then return to the joke without turning the newcomer into a pupil. Avoid asking them to laugh or explaining private information without permission.",
+        "The measure of a welcoming room is not whether it has traditions or private jokes. It is whether new people have a way to participate while established friends can still enjoy what connects them."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Are inside jokes a sign that a group does not like me?",
+      "No. They often reflect familiarity. Notice whether the group makes room for you when you ask for context."
+    ],
+    [
+      "How can I ask about an inside joke without sounding awkward?",
+      "Ask one short question about the person or event being referenced, at a natural pause. Do not insist on a private explanation."
+    ],
+    [
+      "What if the jokes are about me?",
+      "You can say you are uncomfortable and step away if the behaviour continues. You do not owe anyone participation in a joke at your expense."
+    ]
+  ],
+  "sources": [
+    [
+      "Human Relations: humour and identity in temporary groups",
+      "https://journals.sagepub.com/doi/10.1177/0018726702055001606"
+    ],
+    [
+      "DeftBrain: entering an established group",
+      "https://deftbrain.com/guides/conversations/how-to-walk-into-a-room-where-everyone-already-knows-each-other"
+    ]
+  ]
+},
+{
+  "slug": "how-to-stay-in-touch-with-classmates-after-a-course-ends",
+  "title": "How to Stay in Touch With Classmates After a Course Ends",
+  "description": "Keep adult-class friendships going after the final lesson: exchange contact details respectfully, propose a small reunion and create a repeatable routine.",
+  "intro": "A weekly language lesson, ceramics course or evening class gives you a reason to see the same people. Then the final lesson arrives and that automatic reason disappears. To keep a connection, replace the timetable with a small, mutually chosen plan before everyone disperses.",
+  "sections": [
+    {
+      "h": "Start before the final lesson",
+      "p": [
+        "In the second-to-last class, identify one or two people whose company you have genuinely enjoyed. You do not need to collect the entire room's numbers. Say: ‘I’ve liked talking with you during this course. Would you like to keep in touch after next week?’ Offer your own contact details and let them decide how to respond.",
+        "If the class already has a group chat, ask before using it for social plans. Do not copy addresses from a course roster, add people to a new group without agreement, or assume a teacher can share contact information."
+      ]
+    },
+    {
+      "h": "Propose a bridge linked to what you already do",
+      "p": [
+        "A language learner might suggest a half-hour conversation over coffee. A drawing student might propose visiting an exhibition and sketching afterwards. The activity provides structure, which is especially useful when you have enjoyed someone in class but have not yet spent time alone together.",
+        "Offer a date, approximate duration and place: ‘Would you fancy a coffee next Saturday at eleven to practise for half an hour?’ Keep the first plan short, public and inexpensive if possible. It should be easy to decline or suggest an alternative without awkwardness."
+      ]
+    },
+    {
+      "h": "Switch from a class schedule to a friendship schedule",
+      "p": [
+        "Research by Jeffrey Hall on friendship formation links time spent together and shared activities with growing closeness. The practical implication is that exchanging numbers is only the first step; you need opportunities to meet that both people actually want.",
+        "At the end of the first meetup, ask whether another one would be enjoyable. If everyone agrees, choose the next date while you are together. A fortnightly practice hour or monthly museum visit is more manageable than a vague commitment to keep meeting every week indefinitely."
+      ]
+    },
+    {
+      "h": "Make the group small enough to work",
+      "p": [
+        "If several classmates are interested, start with a short gathering rather than a huge reunion. Ask who wants to be included in an ongoing chat and make a separate opt-in list. Share only information relevant to the activity; do not make a new group feel like an obligation.",
+        "Choose the next meeting based on the people who can attend, not a calendar poll that requires every former classmate to be free. People who cannot make it can join a later session when they wish."
+      ]
+    },
+    {
+      "h": "Handle silence and changing interests",
+      "p": [
+        "Send one low-pressure follow-up if an invitation receives no reply. If there is still no response, let it rest. If a person says they are busy but offers another date, that is a different signal from a consistent absence of reciprocal effort.",
+        "Some classroom friendships are enjoyable precisely because of the class. They do not all need to become lifelong relationships. The aim is to give promising connections a chance to continue without turning a shared interest into another duty."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "When should I ask classmates to stay in touch?",
+      "The final two sessions give you time to exchange details voluntarily and make a specific plan before the routine disappears."
+    ],
+    [
+      "What if we already have a class group chat?",
+      "Ask whether members want to use it for occasional social plans, or invite interested people to opt into a separate chat."
+    ],
+    [
+      "How often should former classmates meet?",
+      "Start with a frequency everyone can realistically maintain, such as a monthly shared activity. Change it when people's interests or schedules change."
+    ]
+  ],
+  "sources": [
+    [
+      "Jeffrey A. Hall: How many hours does it take to make a friend?",
+      "https://doi.org/10.1177/0265407518761225"
+    ],
+    [
+      "Benefits of Lifelong Learning in Europe: adult learning project report",
+      "https://pismenost.acs.si/wp-content/uploads/2017/11/BeLL_Glavni-rezultati-projekta_porocilo_2014_en.pdf"
+    ]
+  ]
+},
+{
+  "slug": "how-to-run-a-dinner-club-without-hosting-at-home",
+  "title": "How to Run a Dinner Club When Nobody Can Host at Home",
+  "description": "Keep a recurring dinner group going without a private dining room. Choose accessible public venues, agree a budget and rotate organising rather than cooking.",
+  "intro": "A dinner club does not need a large kitchen, a spare dining table or a member who enjoys washing dishes for six people. If nobody can host at home, separate the recurring social ritual from the venue. The group can remain small, predictable and personal even when the location changes.",
+  "sections": [
+    {
+      "h": "Choose a format that can survive an ordinary month",
+      "p": [
+        "For four to eight people, a regular restaurant table is often the simplest arrangement. Other possibilities include a public picnic when the weather suits, a community room that explicitly permits food, or a café with a bookable table during its quieter hours. Check the rules and accessibility of any venue before proposing it.",
+        "Choose one format for the first three meetings. Novelty is optional; the reason for the dinner is conversation. A reliable place that lets everyone hear one another can be more useful than a different fashionable venue each month."
+      ]
+    },
+    {
+      "h": "Set a total evening budget before inviting people",
+      "p": [
+        "Ask members privately what feels comfortable for a full evening, including food, drinks, tax or service charges where applicable, and travel. Set a ceiling that the group agrees to rather than demanding that everyone explain their finances. Give the price range and menu in advance.",
+        "For example, if the agreed limit is 25 in local currency per person, choose a place where somebody can have a satisfying meal within that amount. This is a hypothetical planning number, not a market price. Avoid a fixed shared menu that requires everyone to pay for alcohol or items they may not consume."
+      ]
+    },
+    {
+      "h": "Rotate the organiser, not the burden of hosting",
+      "p": [
+        "One person handles the reservation, another checks dietary options and accessibility, and another suggests the next date. These tasks can rotate each month. The organiser confirms the headcount, cancellation deadline, seating arrangements and payment policy before booking.",
+        "Keep a single group message with date, location, price expectations and RSVP deadline. Agree who covers a non-refundable deposit before anyone incurs it. Never assume that the organiser will pay for somebody who cancels. Avoid collecting money when individual payments to the venue can work."
+      ]
+    },
+    {
+      "h": "Make a public table feel like a regular gathering",
+      "p": [
+        "Choose a table layout that lets people hear each other and request a quieter time if the venue allows it. Open with one easy question tied to everyone's week and allow conversation to develop naturally. Avoid treating the restaurant staff or other diners as participants in a private game.",
+        "If the group is larger than one conversation can accommodate, split into two nearby tables or reduce the usual headcount by agreement. At the end, confirm the next date. The recurring gathering is the common thread, not ownership of a dining room."
+      ]
+    },
+    {
+      "h": "Create a fallback for bad months",
+      "p": [
+        "Decide in advance what happens if a venue closes, the weather changes or only three people can attend. For example, meet for a shorter café supper instead of postponing for another month. Confirm that outside food is permitted before using shared premises; do not assume public space is available for organised dining.",
+        "The NASA Lifelines supper-club guide describes multiple possible gathering locations. Adapt the idea to your own group and local venue rules. These are independent suggestions, not WTLST-hosted dinners or access to a WTLST event."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Can a supper club meet in restaurants instead of homes?",
+      "Yes, an informal recurring dinner group can use restaurants or other permitted venues. Check reservations, group payments and the comfort of members."
+    ],
+    [
+      "How do we split expenses fairly?",
+      "Agree expectations in advance. Individual bills or agreed contributions can work; ask the venue about its payment policy and avoid surprise costs."
+    ],
+    [
+      "What if nobody wants to organise every month?",
+      "Rotate the reservation role, agree a recurring date and reuse a shortlist of venues. Make each organising task small and explicit."
+    ]
+  ],
+  "sources": [
+    [
+      "NASA Lifelines: Supper Clubs How-to Guide",
+      "https://nasalifelines.org/wp-content/uploads/2024/05/Supper-Clubs-How-To-Guide.pdf"
+    ],
+    [
+      "Outgathr: recurring supper club format and hosting",
+      "https://outgathr.com/guides/start-a-supper-club"
+    ]
+  ]
+},
+{
+  "slug": "how-to-visit-a-private-members-club-before-joining",
+  "title": "How to Visit a Private Members' Club Before Joining",
+  "description": "Considering a private social club? Learn how to request a legitimate tour, assess daily atmosphere and clarify fees and rules before making a commitment.",
+  "intro": "A beautiful photograph of a private club tells you little about how you would spend an ordinary Tuesday there. Before committing money or time to membership, find out whether the specific club offers an authorised visit and what you can actually learn from it. A tour and full member access are not the same thing.",
+  "sections": [
+    {
+      "h": "Find the official way to request a visit",
+      "p": [
+        "Some clubs offer prospective-member tours: Pavilion Club and The Conduit, for example, publish dedicated visit pages. Others restrict visits to invited guests, or may not offer a visit before an application. Check the specific organisation's current website or official membership team.",
+        "A short enquiry is enough: ‘I’m considering membership and would like to understand how people use the club day to day. Is there a prospective-member tour or another authorised way to visit?’ If visits are unavailable, ask for the official membership information instead. Do not imply you are a member or invent a connection."
+      ]
+    },
+    {
+      "h": "If visiting as a guest, understand the limits",
+      "p": [
+        "Ask a member only if they have offered or you have an appropriate relationship. Confirm whether they must accompany you, whether a guest fee applies, which spaces are accessible and what conduct rules apply. Soho House's published house rules are one example of a club that sets conditions on guest access.",
+        "A guest invitation is not an entitlement to return alone, attend private sessions, take photographs or approach other members for referrals. Respect the host's relationship with the club and any posted privacy rules."
+      ]
+    },
+    {
+      "h": "Evaluate an ordinary visit, not just the building",
+      "p": [
+        "If the club permits it, choose a time that resembles when you would actually attend. Notice the sound level, seating comfort, accessibility, staff interactions and whether the space serves your intended purpose. A guided visit may show selected areas only, so ask what is representative and what is not.",
+        "Observe the room without judging members by appearance or intruding on their conversations. Ask whether it is normal for someone to arrive alone and how new members learn the rules or find activities, if any are offered. Do not assume that a friendly tour guarantees future relationships."
+      ]
+    },
+    {
+      "h": "Ask for the costs and conditions in writing",
+      "p": [
+        "Before paying anything, request the complete fee schedule, any joining charges, billing periods, renewal and cancellation terms, eligibility and whether deposits or application fees are refundable. Ask what is included and which services cost extra. Check restrictions on guests, hours and access to other locations if those matter to you.",
+        "Compare what is written with what you were told. If an amenity, event or access right is important to your decision, confirm that it is currently offered and applies to the membership category you are considering. No one should need to rely on an informal promise."
+      ]
+    },
+    {
+      "h": "Give yourself a decision rule",
+      "p": [
+        "After the visit, write down three things: when you would realistically go, what you would use and what would make the recurring expense worthwhile. If you cannot answer those questions, defer a decision. A club may be appealing without being the right fit for your current routine.",
+        "This is a guide to evaluating independent clubs. WTLST's application is separate and free; this article does not describe any WTLST physical club, tour, event or promised benefit."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Can you visit a private members' club before applying?",
+      "Some clubs offer tours or authorised guest visits, others do not. Use the specific club's official membership channel and confirm the terms."
+    ],
+    [
+      "What should I look for during a club tour?",
+      "Consider an ordinary day's usability, atmosphere, rules, accessibility and full costs, not simply the décor."
+    ],
+    [
+      "Does visiting a club improve the chance of admission?",
+      "Do not assume it does. Eligibility, review and capacity depend on the club's own rules. A visit is chiefly a way to evaluate your fit."
+    ]
+  ],
+  "sources": [
+    [
+      "Pavilion Club: book a tour",
+      "https://pavilion.club/book-a-tour/"
+    ],
+    [
+      "The Conduit: visit options",
+      "https://www.theconduit.com/visit-the-conduit/"
+    ],
+    [
+      "Soho House: house rules",
+      "https://qr.sohohouse.com/terms-and-policies/house-rules"
+    ]
+  ]
 }
 ];
