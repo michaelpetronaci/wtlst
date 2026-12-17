@@ -695,5 +695,344 @@ export const fieldNotes=[
       "https://qr.sohohouse.com/terms-and-policies/house-rules"
     ]
   ]
+},
+{
+  "slug": "how-to-invite-a-neighbor-for-coffee",
+  "title": "How to Invite a Neighbor for Coffee When You Barely Know Them",
+  "description": "Turn a familiar hello into a low-pressure coffee invitation, with practical scripts for neighbors who share a building, street or daily routine.",
+  "intro": "You recognise each other in the lift. You have talked about the weather, the broken front gate and perhaps the dog. But neither of you has quite found a way to move from neighbourly politeness to something more. Start with a small invitation that does not make the next encounter awkward if the answer is no.",
+  "sections": [
+    {
+      "h": "Choose a moment that is already conversational",
+      "p": [
+        "If the person is leaving for work, carrying shopping or supervising children, wait. A friendly exchange while walking dogs or collecting the post creates a more natural opening. Notice whether the other person volunteers information, asks you questions or seems comfortable lingering. These are possibilities, not proof of interest.",
+        "If you have only exchanged greetings, introduce yourself first. A name and a comment about something shared are enough. You can have several entirely ordinary encounters before proposing anything. Do not monitor a neighbour's routine or use their address to create contact they have not invited."
+      ]
+    },
+    {
+      "h": "Offer coffee outside the home first",
+      "p": [
+        "A public café or short walk is usually simpler than inviting someone into a private home they have never visited. Try: ‘I’m heading to the café on the corner on Saturday morning. If you’re around, would you fancy a coffee?’ Alternatively: ‘I've enjoyed our chats by the gate. Would you like to grab a coffee sometime next week?’",
+        "Give the person an easy way to say no and a clear sense of the commitment. For many people a short coffee is easier to accept than an open-ended afternoon together. If they suggest a different date, great. If they are noncommittal, do not turn your shared hallway into a follow-up queue."
+      ]
+    },
+    {
+      "h": "Exchange contact details without assuming access",
+      "p": [
+        "If they are interested, offer your number instead of asking for theirs immediately. They can choose whether to get in touch. You do not need to add them to a residential WhatsApp group, copy their information from building correspondence or ask another resident to obtain their details.",
+        "If you already share a building chat, that does not automatically make private social messages welcome. A brief private message after a mutually agreed conversation is different from repeatedly contacting someone you have never spoken with."
+      ]
+    },
+    {
+      "h": "Make the first meeting ordinary",
+      "p": [
+        "Choose a place where both people can order separately and leave comfortably. Keep the conversation broad: local discoveries, hobbies, places to walk or activities nearby. Avoid gossip about residents or asking intrusive questions about their home, finances or relationships.",
+        "If you both enjoyed the coffee, offer another small plan related to something you discussed. If you did not connect beyond friendly neighbourhood topics, that is perfectly fine. A helpful neighbour is a valuable relationship in its own right; not every pleasant interaction needs to become a close friendship."
+      ]
+    },
+    {
+      "h": "Preserve a friendly shared space",
+      "p": [
+        "After a decline, continue saying hello as before. If you receive no reply after offering details, let the invitation rest. People can enjoy your company and still prefer to keep their home life separate from their social life.",
+        "Mayo Clinic's general guidance on adult friendships includes meeting neighbours and suggesting coffee or lunch. The particular advantage here is familiarity: you can build a connection at a pace both people choose, without having to transform your entire neighbourhood into a social club."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is it weird to ask a neighbor for coffee?",
+      "Not if you have a friendly rapport and make the invitation optional. A short public meetup is a useful first step."
+    ],
+    [
+      "Should I leave a note at their door?",
+      "Prefer an ordinary conversation when possible. If you have already agreed to exchange details, a brief note with your own contact information can work; do not keep leaving notes without a response."
+    ],
+    [
+      "What if my neighbor says no?",
+      "Accept it comfortably and maintain the same everyday courtesy. Living near someone does not require friendship."
+    ]
+  ],
+  "sources": [
+    [
+      "Mayo Clinic: friendships and making connections",
+      "https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/friendships/art-20044860"
+    ],
+    [
+      "CDC: improving social connectedness",
+      "https://www.cdc.gov/social-connectedness/improving/index.html"
+    ]
+  ]
+},
+{
+  "slug": "what-to-say-after-an-old-friend-replies",
+  "title": "What to Say After an Old Friend Replies to Your Message",
+  "description": "An old friend has replied after years apart. Turn that first exchange into a comfortable catch-up, without expecting the friendship to resume overnight.",
+  "intro": "The difficult message has been sent. Your old friend has replied: ‘So good to hear from you!’ Suddenly you have a different problem. How do you answer without making a warm moment feel like an obligation? The aim is not to recreate the friendship exactly as it was. It is to find out whether there is a friendship you both want now.",
+  "sections": [
+    {
+      "h": "Reply to the person they are today",
+      "p": [
+        "Start with something in their response, not a long summary of everything you have been doing. If they mention a recent move, ask how they have found the new place. If they say they have been busy, acknowledge that without asking them to explain years of silence.",
+        "A shared memory can be a bridge: ‘I still think about that ridiculous train journey we took.’ Then add a question about the present: ‘What has life been like for you lately?’ Memories can open the door, but the relationship cannot live entirely in the past."
+      ]
+    },
+    {
+      "h": "Read the kind of reply, not the speed",
+      "p": [
+        "A warm reply with questions suggests they may enjoy talking. A friendly but brief acknowledgment may be simply courteous, or the person may not have time right now. Avoid inferring their feelings from response times or punctuation. Answer at a comfortable pace and give them room to participate.",
+        "Research in Communications Psychology found that many people hesitate to initiate contact with former friends even when they want to. It tells us about the initial hurdle, not whether a renewed friendship will flourish. Now that you have crossed that hurdle, the important information is how the exchange develops."
+      ]
+    },
+    {
+      "h": "Offer a catch-up with a small commitment",
+      "p": [
+        "After a genuinely reciprocal exchange, try: ‘It would be lovely to catch up properly. Would a short phone call next week work for you?’ If you live nearby, suggest coffee in a familiar public place. If you live far apart, a twenty-minute call may be more practical than immediately planning an expensive trip.",
+        "If they say ‘we should definitely meet’ but do not offer a date, suggest one concrete time. If that does not work and they do not suggest another, leave the door open without repeatedly chasing. Neither of you needs to commit to a reunion before you know what current life allows."
+      ]
+    },
+    {
+      "h": "If there was a difficult ending, do not skip it",
+      "p": [
+        "A friendship that simply faded differs from one that ended after a conflict. In the latter case, acknowledge your part if appropriate: ‘I know I handled our last conversation badly. I’m sorry for that.’ Do not turn the first reply into a demand for forgiveness or ask the person to revisit painful details before they are willing.",
+        "If they say they would rather not reconnect, respect the answer. A reply is not consent to restart a relationship, and a past friendship does not give either person a claim on the other's time."
+      ]
+    },
+    {
+      "h": "Build the next connection instead of planning forever",
+      "p": [
+        "At the end of a good catch-up, say what you enjoyed. If it feels mutual, propose one more contact point, perhaps a call the following month or a shared activity when you are next in the same city. Ask rather than assume that old habits automatically resume.",
+        "Some renewed friendships become close again; some become occasional, meaningful exchanges. Both can be worthwhile. The test is whether the relationship is satisfying and reciprocal today, not whether it resembles the friendship you remember."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "How soon should I reply to an old friend?",
+      "Reply when you have time to respond thoughtfully. There is no need to delay deliberately or answer instantly."
+    ],
+    [
+      "What if an old friend responds warmly but never asks questions?",
+      "Try one small, specific catch-up invitation if appropriate. If there is no reciprocal effort, leave the exchange on a positive note."
+    ],
+    [
+      "Should I apologize for losing touch?",
+      "A brief acknowledgment can be kind, especially if you let them down. You need not apologize for ordinary changes in life as though they were a betrayal."
+    ]
+  ],
+  "sources": [
+    [
+      "Communications Psychology: hesitation to reach out to old friends",
+      "https://www.nature.com/articles/s44271-024-00075-8"
+    ],
+    [
+      "Scientific American: reconnecting with old friends",
+      "https://www.scientificamerican.com/article/how-to-reconnect-with-old-friends-who-have-become-strangers/"
+    ]
+  ]
+},
+{
+  "slug": "why-do-my-friends-say-yes-but-never-make-plans",
+  "title": "Why Do My Friends Say Yes but Never Make Plans?",
+  "description": "If friends happily join every invitation but rarely organise anything themselves, distinguish planning habits from unequal effort and ask for a fairer routine.",
+  "intro": "You organise the dinners, choose the dates and send the reminders. Your friends come, have a good time and seem pleased to see you. Then weeks pass until you arrange the next thing. Is the friendship one-sided, or have you simply become its unofficial organiser? Look at the whole pattern before deciding.",
+  "sections": [
+    {
+      "h": "Separate accepting from initiating",
+      "p": [
+        "Making a plan is one kind of effort. Showing up reliably, checking in during a difficult week, remembering something important, helping with logistics and listening attentively are others. A friend who rarely proposes plans may still contribute in meaningful ways.",
+        "Research on exchange in friendships suggests that close relationships do not usually operate as immediate, precisely balanced trades. You do not need an equal count of invitations. But it is reasonable to want a friendship that does not depend entirely on your energy."
+      ]
+    },
+    {
+      "h": "Check whether your usual system has trapped you in a role",
+      "p": [
+        "Perhaps you created the group chat, know the restaurants and are good at finding dates. Over time, everyone may have come to expect that you enjoy organising. A friend may happily follow your suggestions without knowing that planning has become a burden.",
+        "Try a direct and neutral request rather than quietly testing the friendship: ‘I love seeing you all, but I’m a bit tired of doing the planning. Would someone else choose a date and place for next month?’ Give one person a clear role if they volunteer, instead of asking everyone collectively to take responsibility."
+      ]
+    },
+    {
+      "h": "Make it easier for the other person to initiate",
+      "p": [
+        "If your friend says they are not good at planning, agree a simple recurring activity rather than asking them to invent a spectacular outing. ‘Could you pick the café next time?’ or ‘Can you send a date for our next walk?’ makes the contribution manageable.",
+        "If scheduling really is difficult, ask what works. A brief Sunday call may fit better than a dinner across town. You are looking for a format in which both people can participate, not setting an exam that only one of you can pass."
+      ]
+    },
+    {
+      "h": "Observe what happens after an explicit conversation",
+      "p": [
+        "A friend who adjusts, suggests a date, takes on a small task or explains a temporary constraint gives you something to work with. One who agrees in the moment but repeatedly ignores the agreement may be showing that this type of friendship is not a priority right now.",
+        "Do not disappear as a secret experiment or keep a ledger of every message. Instead, set a sustainable amount of effort for yourself. You might enjoy hosting once a month but not every week. Tell people what you can offer rather than waiting resentfully for them to guess."
+      ]
+    },
+    {
+      "h": "Decide what relationship is realistic",
+      "p": [
+        "Some friends are excellent company at a gathering but rarely organise one. You can continue to invite them when it suits you while investing more time in people who meet you halfway. You do not need to end every asymmetrical friendship.",
+        "If a person cancels repeatedly, takes your efforts for granted or makes you feel uncomfortable asking for help, consider reducing the time you spend arranging things for them. Reciprocity is not a demand for identical behaviour. It is the experience of knowing that your presence matters to the other person too."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Does never initiating mean a friend doesn't care?",
+      "Not necessarily. Look at their reliability, attention and willingness to share the effort when asked."
+    ],
+    [
+      "Should I stop inviting friends to see if they contact me?",
+      "A direct conversation is fairer than an unexplained withdrawal. Afterwards, reduce your planning effort to a level you genuinely enjoy."
+    ],
+    [
+      "How can I ask friends to organise more often?",
+      "Describe the practical burden and ask for a specific next step, such as selecting a date or making the next reservation."
+    ]
+  ],
+  "sources": [
+    [
+      "Evolution and Human Behavior: tracking and tolerance among friends",
+      "https://www.sciencedirect.com/science/article/pii/S1090513811000432"
+    ],
+    [
+      "Zencare: friendship questions about initiating plans",
+      "https://zencare.co/blog/friendship-qa-denise-sandole/"
+    ]
+  ]
+},
+{
+  "slug": "how-to-host-dinner-when-guests-arrive-at-different-times",
+  "title": "How to Host a Dinner Party When Guests Arrive at Different Times",
+  "description": "Plan a small dinner around staggered arrivals, with a clear meal time, a welcoming first course, and a graceful way to handle late guests.",
+  "intro": "Two guests finish work at six. Another is travelling across town, and one cannot arrive until eight. If you want everyone to feel welcome, do not make the earliest arrivals sit around hungry while the last person feels guilty. Build the evening around a clear arrival window and a distinct meal time.",
+  "sections": [
+    {
+      "h": "Communicate both times before the dinner",
+      "p": [
+        "Instead of a single ambiguous invitation, write: ‘Come from 6:45; we’ll sit down to eat at 7:30. If you're running late, just let me know.’ Use times that fit your own schedule and the guests' known constraints. The distinction helps punctual guests plan and gives later arrivals a realistic expectation.",
+        "If one guest cannot arrive until after the planned meal, discuss that privately in advance. Explain whether it would be comfortable for them to join later or whether choosing a different date would be kinder. Do not require everyone to reorganise their evening around an undisclosed delay."
+      ]
+    },
+    {
+      "h": "Give early arrivals something real to do",
+      "p": [
+        "Prepare a place to sit, water and a small snack; you do not need a full extra reception. Introduce guests who have not met with one shared topic. If you need to finish arranging the table, tell them where to make themselves comfortable rather than disappearing without explanation.",
+        "A simple prompt can help: ‘You both went to that exhibition last month — what did you think?’ Avoid making early guests perform hosting duties unless they offer. The first interval should feel like part of the evening, not the waiting room for it."
+      ]
+    },
+    {
+      "h": "Choose food that fits the schedule",
+      "p": [
+        "Plan a meal with components that can be served without an exact simultaneous arrival. Ask about dietary needs beforehand and choose dishes that fit your abilities, equipment and venue. The more complicated the last-minute preparation, the less attention you have available for the people coming through the door.",
+        "If someone is delayed, follow appropriate food-handling guidance for storage and reheating rather than leaving a serving out indefinitely. Set aside their portion safely if it is practical. The meal should not depend on unsafe holding arrangements or repeated cooking for every arrival."
+      ]
+    },
+    {
+      "h": "Start at the time you promised",
+      "p": [
+        "When the planned time arrives, make a calm decision based on updates you have actually received. If a guest says they are five minutes away and the others are comfortable, a brief adjustment may be reasonable. If there is no clear arrival time, begin as agreed. Message the delayed person privately: ‘We're sitting down now; you're still very welcome when you arrive.’",
+        "When they arrive, greet them without a public interrogation. Introduce them, show them their seat and offer what is available. If the restaurant or a venue has its own reservation or service rules, tell guests these in advance rather than promising flexibility the venue cannot provide."
+      ]
+    },
+    {
+      "h": "Create a second natural point of welcome",
+      "p": [
+        "A change of course or a fresh conversation topic gives somebody who arrives late a way into the table. Give them the context of what is happening without making the whole room repeat a lengthy earlier conversation. They do not have to explain why they were delayed unless they choose to.",
+        "Afterward, ask yourself whether the agreed arrival window worked. If the same problem recurs, change the meal time, venue or gathering format next time. Hospitality means being flexible about people while remaining clear about what the evening can reasonably accommodate. These are independent hosting suggestions, not WTLST events."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "How long should I wait for late dinner guests?",
+      "There is no universal rule. Communicate a meal time in advance and make a short adjustment only when practical for everyone."
+    ],
+    [
+      "Is it rude to eat before everyone arrives?",
+      "When guests know the planned meal time, beginning as agreed can be considerate to those who arrived. Welcome late guests without making a scene."
+    ],
+    [
+      "Can a guest arrive after dinner has started?",
+      "If the host and venue can accommodate it, yes. Confirm in advance and respect any fixed service arrangements."
+    ]
+  ],
+  "sources": [
+    [
+      "The Washington Post: hosting rules and meal timing",
+      "https://www.washingtonpost.com/food/2026/11/19/41-definitive-rules-hosting/"
+    ],
+    [
+      "Teddy Rook Book: arriving and leaving as a guest",
+      "https://teddyrookbook.com/etiquette/teens-and-adults/arriving-leaving/"
+    ]
+  ]
+},
+{
+  "slug": "what-to-do-on-a-private-members-club-waitlist",
+  "title": "What to Do While You're on a Private Members' Club Waitlist",
+  "description": "Understand your place on a private club waitlist, ask about timelines and deposits, follow up respectfully and decide when to consider alternatives.",
+  "intro": "A private club tells you your application is on a waiting list. That is not necessarily a refusal, but it is not membership either. Before investing more time or money, establish exactly what the status means and what you can reasonably expect to happen next.",
+  "sections": [
+    {
+      "h": "Clarify which stage of the process you have reached",
+      "p": [
+        "A waiting list can mean different things: an application awaiting review, an approved applicant waiting for capacity, or a request to join a particular membership category. These are different statuses. Some clubs describe their process publicly, such as Roehampton Club, which explains when applicants enter its waiting list.",
+        "Ask the membership office: ‘Could you confirm whether my application has been reviewed and whether I'm waiting for a decision or for a membership place to become available?’ Keep the response and any reference number. Do not assume that a queue is chronological unless the club explicitly says so."
+      ]
+    },
+    {
+      "h": "Check deposits and changing terms in writing",
+      "p": [
+        "If a fee or deposit is requested, ask what it covers, whether it is refundable, when it is credited toward membership, and what happens if you decline or the club cannot offer a place. Also ask which dues schedule would apply if fees change while you are waiting.",
+        "Policies differ by club and membership type. The American Club's published term-membership waitlist document is one example of a separate policy for a particular category. Read the actual written terms that apply to you and use the club's verified payment channel. Avoid anyone offering to move you up a list for an unofficial fee."
+      ]
+    },
+    {
+      "h": "Agree a reasonable way to receive updates",
+      "p": [
+        "Rather than sending weekly messages, ask whether the club issues status updates and whether it has a recommended follow-up interval. When the stated interval passes, send a short note: ‘I applied in [month] and remain interested. Has my status changed, and is there anything you need from me?’",
+        "If there is no published timeline, the membership team may not be able to predict when space will become available. Acknowledge that uncertainty. If your contact details change, notify the club through its official channel to avoid missing a legitimate offer."
+      ]
+    },
+    {
+      "h": "Do not confuse waiting with participating",
+      "p": [
+        "Unless the club expressly offers an authorised visit or activity for applicants, you are not entitled to member spaces, private events or guest privileges. If an existing member voluntarily offers to invite you, follow the applicable guest policy. Do not seek repeated introductions simply to pressure the decision makers.",
+        "Check whether the club has public activities or published information you can access independently. This is a way to understand its culture, not a tactic for bypassing its admissions process. You can also continue joining open groups that already suit your interests."
+      ]
+    },
+    {
+      "h": "Choose your own review date",
+      "p": [
+        "The waitlist is the club's process; the decision to keep waiting is yours. Write down what you wanted from membership, the maximum commitment you are willing to make, and when you will reassess. If the status remains uncertain or the costs change, ask about withdrawing and any applicable refund procedure before deciding.",
+        "A good club may still be a poor fit for your current circumstances. WTLST is a separate free-to-apply selective-membership experiment; this guide explains other clubs' possible practices, not a WTLST waiting-list timeline, promise of admission or physical membership offering."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Does being on a private club waitlist mean I've been accepted?",
+      "Not always. Ask whether you have been approved subject to capacity or whether a decision is still pending."
+    ],
+    [
+      "How often should I follow up?",
+      "Follow the club's stated interval. If none is provided, request guidance and keep any follow-up brief and respectful."
+    ],
+    [
+      "Will a waitlist deposit guarantee membership?",
+      "Do not assume it does. Verify the written conditions, refund rules and whether payment confers any specific status."
+    ]
+  ],
+  "sources": [
+    [
+      "Roehampton Club: application process",
+      "https://www.roehamptonclub.co.uk/articles/application-process"
+    ],
+    [
+      "The American Club: term membership waitlist policy",
+      "https://amclub.org.sg/wp-content/uploads/2023/01/Term-Membership-Waitlist.pdf"
+    ],
+    [
+      "Real Club de Campo Villa de Madrid: waiting list updates",
+      "https://www.ccvm.es/lista-de-espera"
+    ]
+  ]
 }
 ];
