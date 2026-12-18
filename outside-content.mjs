@@ -1034,5 +1034,344 @@ export const fieldNotes=[
       "https://www.ccvm.es/lista-de-espera"
     ]
   ]
+},
+{
+  "slug": "how-to-find-a-third-place-as-an-adult",
+  "title": "How to Find a Third Place as an Adult (and Actually Become a Regular)",
+  "description": "Find a welcoming place outside home and work, test whether it fits your routine, and build familiarity without needing to spend money every time.",
+  "intro": "A third place is somewhere outside home and work where ordinary life happens with other people around. The valuable part is not finding a particularly beautiful café or impressive club. It is finding somewhere you can return often enough that your presence stops being unusual.",
+  "sections": [
+    {
+      "h": "Start with a place you can realistically repeat",
+      "p": [
+        "Draw a mental map of the places you already pass on a typical week. Look for an accessible library, community centre, independent café, public garden, recreation space or regular public activity. Consider the journey in both directions. A wonderful place an hour away may be harder to sustain than a modest one ten minutes from home.",
+        "The concept of a third place is associated with sociologist Ray Oldenburg. Research from the Survey Center on American Life discusses how both commercial and public amenities can support social connection. A third place need not require a membership or a purchase, and a public library may offer a different kind of connection from a pub or café."
+      ]
+    },
+    {
+      "h": "Test three different kinds of place",
+      "p": [
+        "Try a place where you can simply coexist with other people, such as a reading room; a place with a shared activity, such as a public chess session; and a place where casual conversation is customary, such as a neighbourhood café. Visit only at times you can realistically repeat. These are exploratory visits, not a series of obligations.",
+        "Look for clear opening hours, reasonable cost, accessible seating and a setting where newcomers are welcome. Check the actual rules before starting a conversation or using a space for an activity. Quiet library areas, for instance, are not intended for casual group discussions."
+      ]
+    },
+    {
+      "h": "Make the routine before trying to make friends",
+      "p": [
+        "Choose one candidate and give it a regular slot in your week for the next month. You might read at the same café on Saturday mornings, attend a public library's weekly discussion or take the same walk through a park. The point is to create opportunities for recognition rather than demand conversation from strangers.",
+        "A repeated hello, knowing the name of a fellow regular or noticing someone has brought a different book are small signs of familiarity. They are not a guarantee of friendship. Let people respond at their own pace and avoid interpreting routine friendliness from a worker as a personal invitation."
+      ]
+    },
+    {
+      "h": "Notice what makes a place easy to belong to",
+      "p": [
+        "After several visits, ask whether you can spend time there without performing or buying more than you intended. Do people arrive alone? Does the layout permit casual social contact without trapping people in conversation? Are the rules clear and the cost sustainable? Can you return even when you do not feel particularly sociable?",
+        "If you always have to book, travel far, spend heavily or know an insider, it may still be a rewarding destination, but it may not make a useful everyday third place. A regular activity can also serve the same purpose if the location changes but the people and routine remain familiar."
+      ]
+    },
+    {
+      "h": "Choose a place that fits rather than forcing one to work",
+      "p": [
+        "After a month, keep the place if you enjoy the experience itself, whether or not you have made a new friend. If something feels uncomfortable or inaccessible, try another. You are allowed to have several third places for different parts of your life, and you are not obliged to socialise every time you visit.",
+        "WTLST explores questions about whom we choose to spend time with. Its Door Test is a playful editorial exercise, not a physical venue or an entitlement to a membership benefit. Your third place can be entirely independent of any selective community."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Can a library be a third place?",
+      "Yes. A library can provide a low-cost opportunity to spend time among others. Use designated social and activity areas for conversation."
+    ],
+    [
+      "Does a third place have to be free?",
+      "No, but it should be affordable enough to return regularly. Public spaces can be alternatives to venues that require purchases."
+    ],
+    [
+      "How long does it take to become a regular?",
+      "There is no fixed time. Try returning at a consistent time for several weeks and assess whether the place suits you."
+    ]
+  ],
+  "sources": [
+    [
+      "Survey Center on American Life: public places and commercial spaces",
+      "https://www.americansurveycenter.org/research/public-places-and-commercial-spaces-how-neighborhood-amenities-foster-trust-and-connection-in-american-communities/"
+    ],
+    [
+      "American Historical Association: finding a third place in libraries",
+      "https://www.historians.org/perspectives-article/my-libraries-finding-a-third-place-october-2023/"
+    ]
+  ]
+},
+{
+  "slug": "how-to-find-social-groups-without-drinking",
+  "title": "How to Find Social Groups That Don't Revolve Around Drinking",
+  "description": "Discover activity-led social groups that work whether or not you drink, assess their format before joining, and make plans without explaining your choices.",
+  "intro": "You do not need to dislike drinking to want a social life that does not depend on it. If the usual invitations are all to bars, look for groups with a different reason to meet. The best starting point is often the activity you would enjoy even if nobody ordered a drink.",
+  "sections": [
+    {
+      "h": "Search for the activity before the social label",
+      "p": [
+        "Instead of searching only for sober friendship, search for your interest plus a local group, club, class or weekly session. Walking groups, board games, drawing circles, volunteering, choir rehearsals and book discussions may have a purpose independent of drinking. Check whether an activity is actually open to newcomers and whether there is a fee.",
+        "Meetup also has an alcohol-free topic directory. That can help locate explicitly alcohol-free gatherings, but the existence of a listing is not proof of quality, current availability or a safe environment. Check recent activity, the organiser's description and the actual meeting location before committing."
+      ]
+    },
+    {
+      "h": "Distinguish no-drinking from drinking-optional",
+      "p": [
+        "A daytime craft class might involve no alcohol during the activity but have an optional pub visit afterwards. An explicitly alcohol-free group may ask everyone not to drink at all. A restaurant gathering might welcome both choices. Decide which arrangement suits you before attending.",
+        "You can ask the organiser directly: ‘Is the main meetup itself centred on the activity, or does the group usually move to a bar afterwards?’ You do not need to disclose a medical history, religious belief or personal reason for the question. If avoiding venues with alcohol is important to you, say that simply and verify the venue's arrangements."
+      ]
+    },
+    {
+      "h": "Choose a format that encourages repeated contact",
+      "p": [
+        "A recurring session with a recognisable set of participants is a useful starting point. Look for a consistent schedule, reasonable costs, a shared task and a way to ask questions before the first visit. A one-off alcohol-free party may be enjoyable but may not offer the same opportunity for familiar faces to return.",
+        "If the group is based on a class or skill, ask whether beginners can join midway through and whether equipment is provided. If the activity is outdoors, clarify the route and accessibility. Focus on the practical barriers that could otherwise keep you from coming back."
+      ]
+    },
+    {
+      "h": "Prepare a simple response to an invitation for drinks",
+      "p": [
+        "Try: ‘I'd love to join the group afterwards if there's a good non-alcoholic option,’ or ‘I'm going to skip the pub tonight, but I'll be back for next week's session.’ Both allow you to participate on terms that suit you. If someone presses for a reason, you can say: ‘I just prefer not to drink.’",
+        "You can also suggest a different plan: ‘Would anyone fancy coffee before next Saturday’s walk?’ Choose a real date and an activity connected to what you already share. The objective is to create another invitation, not criticise the group's existing choices."
+      ]
+    },
+    {
+      "h": "Make a decision after a few real experiences",
+      "p": [
+        "Notice whether the group respects your preferences, whether participation depends on buying drinks, and whether the conversations are enjoyable. A group can be friendly without being a good fit for your schedule or boundaries. If you feel pressured, leave rather than repeatedly negotiating your choice.",
+        "If you are looking for specialist peer support rather than ordinary social activities, distinguish those purposes when researching groups. This guide concerns finding independent social circles, not treatment or a WTLST-hosted programme. You can decide for yourself what type of company and setting work for you."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Where can I meet people without going to bars?",
+      "Try recurring public activities, classes, volunteering and interest groups. Alcohol-free directories can be another starting point."
+    ],
+    [
+      "Do I need to say why I don't drink?",
+      "No. You can simply ask about the group format or say you prefer an alcohol-free option."
+    ],
+    [
+      "How do I know if a group is actually alcohol-free?",
+      "Read the event description and ask the organiser about the venue and any after-event plans. Do not rely on the group name alone."
+    ]
+  ],
+  "sources": [
+    [
+      "Meetup: alcohol-free groups directory",
+      "https://www.meetup.com/topics/nondrinker/"
+    ],
+    [
+      "CDC: improving social connectedness",
+      "https://www.cdc.gov/social-connectedness/improving/index.html"
+    ]
+  ]
+},
+{
+  "slug": "how-to-introduce-two-friends-who-have-never-met",
+  "title": "How to Introduce Two Friends Who Have Never Met (Without Doing All the Talking)",
+  "description": "Bring two friends together with a short introduction, a shared conversation hook and a graceful exit that lets them connect in their own way.",
+  "intro": "You know both people well, but they know nothing about one another. It can be tempting to tell each of them a lengthy biography of the other or keep the entire conversation going yourself. A better introduction gives them useful context, then enough space to discover their own connection.",
+  "sections": [
+    {
+      "h": "Before introducing them, find a genuine reason",
+      "p": [
+        "A shared hobby, neighbourhood, experience or question can help. Perhaps both friends enjoy photography or recently started working independently. Choose something they have openly shared and that is safe to mention. Do not introduce them on the basis of an assumed relationship status, private health detail, finances or sensitive story.",
+        "If you are arranging a meeting specifically for the two people, ask both whether they would like the introduction before exchanging contact details. If they simply arrive at the same gathering, a normal in-person introduction is appropriate without framing it as a favour either person owes you."
+      ]
+    },
+    {
+      "h": "Use names and one bridge, not two biographies",
+      "p": [
+        "Try: ‘Leila, meet Ben. You both have opinions about bookshops, and I think you’ve each found a good one in this neighbourhood.’ Then invite a concrete reply: ‘Which one would you recommend first?’ Or: ‘Maya, this is Daniel. You both tried that ceramics studio — what did you make?’",
+        "Emily Post's guidance emphasises courteous language and including both people in the introduction. Put that principle into practice by looking at each person, saying both names clearly and giving each person an easy opening. Avoid presenting one friend as more important than the other because of their job or social status."
+      ]
+    },
+    {
+      "h": "Give the conversation room to move beyond the bridge",
+      "p": [
+        "Stay for the first exchange. If one person answers briefly, offer a gentle follow-up or a different shared subject. If the two people start asking each other questions, let that happen without adding your own commentary to every answer. A successful introduction does not require you to remain at the centre.",
+        "At a gathering where somebody knows nobody, linger longer if they seem stranded. You can introduce them to another guest or invite them into a shared task. Do not insist that two people become friends simply because you thought they would get along."
+      ]
+    },
+    {
+      "h": "Step away without making anyone feel abandoned",
+      "p": [
+        "When both are engaged, say something ordinary: ‘I'll let you two compare notes while I get us some water.’ Or: ‘I'm going to greet the others — good to have you both here.’ If their conversation has run out, you can continue as a group rather than forcing a private exchange.",
+        "Do not announce that the introduction is over, assess their compatibility aloud or offer your own friendship predictions. It should feel like a natural meeting, not an audition. If somebody looks uncomfortable, give them a dignified route back into the wider room."
+      ]
+    },
+    {
+      "h": "Follow up only where there is mutual interest",
+      "p": [
+        "If one friend later asks to contact the other, ask permission before sharing a number or introducing them by message. If both agree, write a short group message mentioning the shared interest and then let them take it from there. No repeated reminders are necessary.",
+        "Your role is to create an opportunity. The friendship, if one develops, belongs to the two people. A good introduction can simply result in a pleasant conversation, and that is enough."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "What should I say when introducing two friends?",
+      "Say both names, explain one genuine shared topic, then offer a question they can both answer."
+    ],
+    [
+      "Should I stay with them after the introduction?",
+      "Stay long enough to make sure they have a natural opening. Step away when the conversation is moving comfortably."
+    ],
+    [
+      "Can I share their phone numbers afterwards?",
+      "Ask each person's permission before sharing their contact information or starting a group message."
+    ]
+  ],
+  "sources": [
+    [
+      "Emily Post: making introductions",
+      "https://emilypost.com/advice/making-introductions"
+    ],
+    [
+      "CDC: social connectedness",
+      "https://www.cdc.gov/social-connectedness/improving/index.html"
+    ]
+  ]
+},
+{
+  "slug": "how-to-ask-dinner-guests-to-put-phones-away",
+  "title": "How to Ask Dinner Guests to Put Their Phones Away Without Being Rude",
+  "description": "Set a shared phone-free dinner expectation without confiscating devices, embarrassing guests or excluding people who need to remain reachable.",
+  "intro": "You have invited people to dinner because you want to talk with them. But the table is full of screens, and you are not sure how to change the mood without turning the evening into a lecture. A useful phone-free invitation describes the experience you hope to create, while leaving guests in control of their own devices.",
+  "sections": [
+    {
+      "h": "Make the expectation known before people arrive",
+      "p": [
+        "A message with the invitation is easier to receive than a surprise instruction at the door. Try: ‘I'd love to make this a conversation-first dinner, so I'm planning to keep my phone away during the meal. Join me if you can; of course stay reachable if you need to.’ This describes a shared preference, not a rule you intend to enforce by taking people's possessions.",
+        "If a strictly device-free format is essential to a particular activity, say so beforehand and make any necessary accommodations clear. That allows invitees to decide whether the gathering works for them. Do not impose a new condition after people have already arrived."
+      ]
+    },
+    {
+      "h": "Make it a specific interval rather than an entire evening",
+      "p": [
+        "A meal or a single course is a more understandable commitment than an undefined ban. You can suggest taking any desired photos before sitting down, provided everyone in the frame agrees. Then say: ‘Shall we keep our phones away until we finish eating?’",
+        "A University of British Columbia report describes a study in which participants assigned to keep phones at the table reported more distraction and less enjoyment than those assigned to put them away. That supports the idea of trying a conversation-first interval; it does not prove that every guest must stop using a device to enjoy a meal."
+      ]
+    },
+    {
+      "h": "Do not make guests surrender their phones",
+      "p": [
+        "A basket may sound playful, but it can create pressure or raise concerns about access and responsibility. Let people keep their phones wherever they prefer. A silent device in a pocket or bag may be sufficient for someone who wants to participate. If a guest needs to see a notification, that should not require them to ask permission.",
+        "Some guests may need a device for accessibility, translation, caregiving, work obligations or medical monitoring. You do not need details. A simple acknowledgment that devices are sometimes necessary protects people from having to explain private circumstances in front of the table."
+      ]
+    },
+    {
+      "h": "Model the behaviour and redirect gently",
+      "p": [
+        "Put your own phone away when the interval starts, and make the conversation worth joining. Ask one open question related to the people present, then listen rather than working through a script. If someone reaches for a phone, let an occasional check pass without comment.",
+        "If a guest repeatedly scrolls during a conversation and it is affecting others, address the situation discreetly: ‘I'd love your thoughts on this when you're free.’ If necessary, speak privately. Avoid announcing who has broken a rule or inviting the table to shame someone."
+      ]
+    },
+    {
+      "h": "End with an invitation, not a verdict",
+      "p": [
+        "When the meal ends, return to an ordinary relaxed rhythm. People may want to check messages, arrange transport or take a photograph. If you enjoyed the phone-free interval, mention that and ask whether people would like to try it again at a future gathering.",
+        "A good dinner is not a contest between technology and sociability. It is a setting in which people can be present without being controlled. These suggestions are for independent gatherings; WTLST does not offer a hosted phone-free dinner or other promised event."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Is it rude to ask people not to use phones at dinner?",
+      "Not necessarily. Explain the desired format in advance or invite a brief shared interval without criticism or confiscation."
+    ],
+    [
+      "What if a guest needs their phone?",
+      "Let them keep it accessible without requiring an explanation. Accessibility, safety and practical obligations matter."
+    ],
+    [
+      "Should I use a phone basket?",
+      "You do not need one. An optional agreement to keep devices out of active use can preserve privacy and access."
+    ]
+  ],
+  "sources": [
+    [
+      "UBC Psychology: phone use and enjoyment during dinner",
+      "https://psych.ubc.ca/news/not-enjoying-your-dinner-out-try-putting-the-phone-away/"
+    ],
+    [
+      "Veranda: dinner party phone etiquette",
+      "https://www.veranda.com/luxury-lifestyle/entertaining/a45815634/holiday-entertaining-etiquette/"
+    ]
+  ]
+},
+{
+  "slug": "private-members-club-vs-coworking-space",
+  "title": "Private Members' Club vs Coworking Space: Which Fits Your Actual Routine?",
+  "description": "Compare a private social club and a coworking membership by purpose, access, working rules, cost and everyday use before committing to either.",
+  "intro": "A workspace with a beautiful lounge and a club with places to work can look similar in photographs. The important difference is what each membership actually lets you do on an ordinary day. If you are choosing between them, start with the activities you need rather than the label on the front door.",
+  "sections": [
+    {
+      "h": "Separate the primary purpose from the amenities",
+      "p": [
+        "A coworking membership typically provides access to shared work facilities, with options that may range from flexible desks to dedicated offices. A private social club may organise access around a member community, shared interests, hospitality or other activities. Neither description guarantees a particular amenity. Some businesses combine both models.",
+        "Regus describes coworking in terms of shared work space, while No18 describes a combined workspace and members-club offering. The Conduit describes a community-oriented club with a stated purpose. These examples illustrate why reading the actual membership terms is more useful than deciding based on branding alone."
+      ]
+    },
+    {
+      "h": "Write down the three things you need every week",
+      "p": [
+        "For work, list tasks such as focused desk time, confidential calls, meeting clients, reliable connectivity or printing. For social use, list the experiences you actually seek, such as seeing familiar people, attending permitted activities or spending time in a shared lounge. Decide which functions are essential and which are simply appealing.",
+        "If your schedule includes both, compare a combined space with the option of using separate arrangements. A work membership may not help you build relationships if everyone is working privately; a social venue may not permit the kind of laptop use or meetings you require."
+      ]
+    },
+    {
+      "h": "Ask the questions that determine everyday usability",
+      "p": [
+        "For each space, ask whether a desk is guaranteed, when laptops are allowed, whether calls are permitted in shared rooms, what private rooms cost and whether guests or clients can enter. If you expect social participation, ask which activities are currently provided, whether any cost extra and whether a member must book or meet eligibility conditions.",
+        "If you are visiting, request an authorised tour that matches the time you would normally go. A lunchtime walk-through is not necessarily representative of a Monday morning. Do not assume you can use guest access to test facilities the club reserves for a different membership category."
+      ]
+    },
+    {
+      "h": "Compare the full cost using your expected visits",
+      "p": [
+        "Request written costs for joining, recurring dues, room bookings, extra services, guest charges and any minimum commitment. Consider transport and the days you can realistically attend. Divide the expected total over your intended number of visits to compare usable access, not simply headline monthly fees.",
+        "For example, a hypothetical annual commitment of 1,200 in local currency used on forty days works out at thirty per visit before any extras. That is an illustrative calculation, not a price quote. If you require a private call room every week, include its actual cost rather than assuming it is included."
+      ]
+    },
+    {
+      "h": "Decide based on fit, not status",
+      "p": [
+        "If reliable desk access drives your decision, prioritise a plan that explicitly provides it. If meaningful social interaction is your priority, consider whether the group has a clear purpose, a welcoming routine and transparent participation rules. If both matter, verify both rather than assuming a premium label solves the problem.",
+        "WTLST is a separate free-to-apply selective-membership experiment. It does not promise a physical clubhouse, workspace, events or other member benefits. This comparison concerns independent providers and gives you a framework for evaluating their actual offerings."
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Can private members' clubs also be coworking spaces?",
+      "Some offer both types of access, but laptop, booking and guest policies vary. Check the particular membership category."
+    ],
+    [
+      "Which is better for meeting people?",
+      "Neither automatically wins. Look for repeated opportunities for genuine interaction and a format that fits your interests."
+    ],
+    [
+      "Can I use a private members' club as an office?",
+      "Only where its rules and membership terms permit the work you need to do. Confirm laptop hours, calls, desk availability and extra costs first."
+    ]
+  ],
+  "sources": [
+    [
+      "Regus: coworking space overview",
+      "https://www.regus.com/en/coworking/coworking-index-page"
+    ],
+    [
+      "No18: services and member access",
+      "https://www.no18.com/products-and-services"
+    ],
+    [
+      "The Conduit: membership",
+      "https://www.theconduit.com/membership/"
+    ]
+  ]
 }
 ];
